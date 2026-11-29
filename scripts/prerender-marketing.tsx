@@ -3,6 +3,7 @@ import React from 'react';
 import { renderToPipeableStream } from 'react-dom/server';
 import { PassThrough } from 'node:stream';
 import Home from '../src/pages/Home';
+import LeadershipAcademy from '../src/pages/LeadershipAcademy';
 import About from '../src/pages/About';
 import { OrganizationSchema } from '../src/components/SEOSchemas';
 import { MemoryRouter } from 'react-router-dom';
@@ -16,6 +17,7 @@ import { marketingHtml } from '../src/server/marketingHtml';
 
 const pages = {
   '/': <Home />,
+  '/programmes/leadership-academy': <LeadershipAcademy />,
   '/about': <About />,
   '/youth-employability-programmes-manchester': <YouthEmployabilityManchester />,
   '/for-organisations/partnerships': <CohortProgramme />,

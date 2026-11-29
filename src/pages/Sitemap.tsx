@@ -11,6 +11,7 @@ const groups = [
   { title: 'Programmes and opportunities', links: [
     ['/assessment', 'Free discovery assessment'],
     ['/for-young-people', 'For young people'], ['/programmes', 'All programmes'],
+    ['/programmes/leadership-academy', 'Leadership Academy'],
     ['/programmes/pthfndr-accelerator', 'PthFndR Accelerator'],
     ['/programmes/discover-bootcamp', 'Discover Bootcamp'],
     ['/programmes/upskill-accelerators', 'Upskill Accelerators'],

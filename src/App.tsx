@@ -40,6 +40,7 @@ const Stories = lazy(() => import('./pages/Stories'));
 const PthFndRAccelerator = lazy(() => import('./pages/PthFndRAccelerator'));
 const DiscoverBootcamp = lazy(() => import('./pages/DiscoverBootcamp'));
 const UpskillAccelerators = lazy(() => import('./pages/UpskillAccelerators'));
+const LeadershipAcademy = lazy(() => import('./pages/LeadershipAcademy'));
 const Programmes = lazy(() => import('./pages/Programmes'));
 const Community = lazy(() => import('./pages/Community'));
 const Team = lazy(() => import('./pages/Team'));
@@ -114,6 +115,7 @@ export default function App() {
             <Route path="stories" element={<Stories />} />
             <Route path="community" element={<Community />} />
             <Route path="team" element={<Team />} />
+            <Route path="programmes/leadership-academy" element={<LeadershipAcademy />} />
             <Route path="programmes" element={<Programmes />} />
             <Route path="programmes/pthfndr-accelerator" element={<PthFndRAccelerator />} />
             <Route path="programmes/discover-bootcamp" element={<DiscoverBootcamp />} />

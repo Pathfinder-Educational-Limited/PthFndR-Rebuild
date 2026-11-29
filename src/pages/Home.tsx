@@ -79,6 +79,15 @@ export default function Home() {
         </div>
       </section>
 
+      <section aria-label="Leadership Academy recruitment" className="bg-pth-navy-deep py-5 text-white">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 sm:px-6 lg:px-8">
+          <p><strong>PthFndR Leadership Academy</strong> · April 2027 to March 2028</p>
+          <Link to="/programmes/leadership-academy" className="inline-flex min-h-11 items-center gap-2 font-bold underline underline-offset-4">
+            Explore the Academy <ArrowRight size={18} aria-hidden="true" />
+          </Link>
+        </div>
+      </section>
+
       <section aria-label="About Pathfinder Educational Limited" className="bg-white py-8">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading font-bold text-pth-navy text-xl mb-3">PthFndR — Pathfinder Educational Limited</h2>

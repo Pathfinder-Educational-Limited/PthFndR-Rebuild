@@ -37,6 +37,7 @@ export const clientRoutes = [
   "/community",
   "/team",
   "/programmes",
+  "/programmes/leadership-academy",
   "/programmes/pthfndr-accelerator",
   "/programmes/discover-bootcamp",
   "/programmes/upskill-accelerators",
