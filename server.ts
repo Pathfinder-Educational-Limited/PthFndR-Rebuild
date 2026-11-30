@@ -121,6 +121,33 @@ async function startServer() {
     }
   });
 
+  app.post("/api/leadership-academy/interest", async (req: Request, res: Response) => {
+    const fields = req.body ?? {};
+    const name = typeof fields.name === "string" ? fields.name.trim() : "";
+    const email = typeof fields.email === "string" ? fields.email.trim() : "";
+    const town = typeof fields.town === "string" ? fields.town.trim() : "";
+
+    if (!name || name.length > 80 || !town || town.length > 100 ||
+        email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      return res.status(400).json({ error: "Enter your first name, email address and town or city." });
+    }
+
+    try {
+      await saveContact({
+        name,
+        email,
+        role: "young_person",
+        source: "leadership-academy-interest",
+        interest_in: "Leadership Academy 2027–28",
+        message: `Town or city: ${town}`,
+      });
+      return res.status(201).json({ success: true });
+    } catch (error) {
+      captureException(error as Error, { endpoint: "/api/leadership-academy/interest" });
+      return res.status(503).json({ error: "Could not save your interest. Please try again." });
+    }
+  });
+
   // Assessment (free diagnostic) lead capture
   app.post("/api/assessment", async (req: Request, res: Response) => {
     try {
