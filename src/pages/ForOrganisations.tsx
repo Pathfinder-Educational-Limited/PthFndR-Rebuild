@@ -1,4 +1,5 @@
 import SEO from '../components/SEO';
+import { marketingPages } from '../content/seo/pages';
 import { Users, ArrowRight, CheckCircle2, TrendingUp, Handshake, BrainCircuit } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { PHONE_TEL_HREF, PHONE_WHATSAPP_HREF } from '../constants/contact';
@@ -9,8 +10,8 @@ export default function ForOrganisations() {
   return (
     <>
       <SEO 
-        title="For Organisations | PthFndR"
-        description="Commission a managed employability programme or host a short employer project with PthFndR."
+        {...marketingPages['/for-organisations']}
+        url="https://pthfndr.org/for-organisations"
       />
 
       {/* HERO SECTION */}
@@ -28,7 +29,7 @@ export default function ForOrganisations() {
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link to="/for-organisations/create-opportunities" className="bg-pth-green text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#4ea858] transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 inline-flex items-center gap-2">
-                  Explore employer projects <ArrowRight size={20} aria-hidden="true" />
+                  Host a project <ArrowRight size={20} aria-hidden="true" />
                 </Link>
                 <a href="#partnership" className="border-2 border-pth-navy text-pth-navy px-8 py-4 rounded-xl font-bold text-lg hover:bg-pth-navy hover:text-white transition-all inline-flex items-center">
                   Commission a programme

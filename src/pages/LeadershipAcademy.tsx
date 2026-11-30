@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
+import { marketingPages } from '../content/seo/pages';
 import { CONTACT_EMAIL } from '../constants/contact';
 
 const emailLink = (subject: string) => `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`;
@@ -70,8 +71,7 @@ export default function LeadershipAcademy() {
   return (
     <>
       <SEO
-        title="Leadership Academy 2027–28 | PthFndR"
-        description="Register interest in PthFndR’s Leadership Academy for 16–24-year-olds. Six weeks of practical leadership and a real project, followed by three to six months of support."
+        {...marketingPages['/programmes/leadership-academy']}
         url="https://pthfndr.org/programmes/leadership-academy"
       />
       <section className="bg-pth-warm py-16 sm:py-24">
@@ -93,7 +93,7 @@ export default function LeadershipAcademy() {
         <div className="rounded-2xl bg-slate-50 p-6 sm:p-8">
           <h2 className="font-heading text-2xl font-bold text-pth-navy">Six weeks to practise leadership</h2>
           <p className="mt-3 leading-relaxed text-slate-700">
-            Explore your strengths, practise communicating and working in a team, then take responsibility for part of a brief from an employer or community organisation. Use your work and feedback as examples in applications and interviews.
+            Use Know–Be–Do to understand your strengths, practise leading yourself and others, and take responsibility for part of a team project with an employer or community organisation. Reflect on your decisions and use feedback to plan your next step.
           </p>
         </div>
         <div className="rounded-2xl bg-slate-50 p-6 sm:p-8">

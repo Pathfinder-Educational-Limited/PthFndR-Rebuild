@@ -63,3 +63,21 @@ test('corporate landing page exposes company identity and brand links without Ja
   const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => JSON.parse(match[1]));
   assert.equal(schemas.find(schema => schema['@type'] === 'AboutPage').mainEntity['@id'], 'https://pthfndr.org/#organization');
 });
+
+test('both youth routes are linked and crawlable, with distinct content and metadata', () => {
+  const home = readFileSync('dist/prerender/index.html', 'utf8');
+  const sitemap = readFileSync('public/sitemap.xml', 'utf8');
+  for (const [route, heading, action] of [
+    ['/for-young-people', 'Work experience for 16–24-year-olds', 'href="/opportunities"'],
+    ['/programmes/leadership-academy', 'PthFndR Leadership Academy', 'id="register"'],
+  ]) {
+    const html = readFileSync(`dist/prerender${route}/index.html`, 'utf8');
+    assert.ok(home.includes(`href="${route}"`));
+    assert.ok(sitemap.includes(`<loc>https://pthfndr.org${route}</loc>`));
+    assert.ok(html.includes(`rel="canonical" href="https://pthfndr.org${route}"`));
+    assert.ok(html.includes(`<title>${marketingPages[route].title}</title>`));
+    assert.match(html, new RegExp(`<h1[^>]*>${heading}</h1>`));
+    assert.ok(html.includes(action));
+  }
+  assert.doesNotMatch(sitemap, /<loc>https:\/\/pthfndr.org\/passport<\/loc>/);
+});

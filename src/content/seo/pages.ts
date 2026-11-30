@@ -1,7 +1,8 @@
 export const marketingPages: Record<string, { title: string; description: string; canonical?: string }> = {
-  '/': { title: 'PthFndR | Pathfinder Educational Limited | Youth Employability', description: 'Manchester-based employability programmes for 16–24-year-olds. Commission a supported cohort programme or host a short employer project.' },
+  '/': { title: 'Youth Work Experience & Leadership | PthFndR', description: 'PthFndR helps 16–24-year-olds build practical skills through short employer projects in Greater Manchester and the PthFndR Leadership Academy.' },
+  '/programmes': { title: 'Work Experience & Youth Leadership Programmes | PthFndR', description: 'Explore PthFndR’s two routes for 16–24-year-olds: short employer projects and the PthFndR Leadership Academy.' },
   '/programmes/leadership-academy': {
-    title: 'Leadership Academy 2027–28 | PthFndR',
+    title: 'Youth Leadership Academy 2027–28 | PthFndR',
     description: 'Register interest in PthFndR’s Leadership Academy for 16–24-year-olds. Six weeks of practical leadership and a real project, followed by three to six months of support.',
   },
   '/about': { title: 'About Pathfinder Educational Limited | PthFndR', description: 'Meet Pathfinder Educational Limited, the Manchester-based company behind PthFndR, Sterizo and EmployaLingua. Learn about our purpose, people and programmes.' },
@@ -12,5 +13,5 @@ export const marketingPages: Record<string, { title: string; description: string
   '/for-organisations': { title: 'Youth Employability Delivery Partner | PthFndR', description: 'Commission a youth employability programme or host a short employer project. Manchester-based delivery with preparation, coordination and agreed reporting.' },
   '/for-organisations/create-opportunities': { title: 'Host Work Experience & Short Employer Projects | PthFndR', description: 'Create meaningful work experience for young people aged 16–24. Share a short employer brief and discuss preparation, supervision, outputs and delivery support.' },
   '/for-organisations/social-value': { title: 'Youth Employment Support for Commissioners | PthFndR', description: 'Discuss a scoped youth employment and NEET prevention pilot in Greater Manchester, with employer engagement, practical skills evidence and agreed reporting.' },
-  '/for-young-people': { title: 'Work Experience & Employability Support for 16–24s | PthFndR', description: 'Explore short employer projects, discover your strengths and build practical skills. Manchester-based support for young people aged 16–24; availability varies.' },
+  '/for-young-people': { title: 'Work Experience for 16–24s in Greater Manchester | PthFndR', description: 'Explore short employer projects for 16–24-year-olds in Greater Manchester. Get practical work experience, feedback and examples for applications.' },
 };

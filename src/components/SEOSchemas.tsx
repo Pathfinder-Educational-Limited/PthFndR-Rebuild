@@ -73,15 +73,15 @@ export function HomePageSchema() {
       data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'PthFndR | Pathfinder Educational Limited | Youth Employability',
+        name: 'Youth Work Experience & Leadership | PthFndR',
         description:
-          'PthFndR delivers managed employability programmes for 16–24-year-olds, connecting preparation, short employer projects and evidence of practical skills.',
+          'PthFndR helps 16–24-year-olds build skills through short employer projects and the PthFndR Leadership Academy.',
         url: `${ORIGIN}/`,
         isPartOf: { '@type': 'WebSite', name: 'PthFndR', url: ORIGIN },
         mainEntity: {
           '@type': 'EducationalOrganization',
           name: 'PthFndR',
-          description: 'Managed employability programmes and short employer projects',
+          description: 'Youth work experience and practical leadership programmes',
         },
         breadcrumb: {
           '@type': 'BreadcrumbList',

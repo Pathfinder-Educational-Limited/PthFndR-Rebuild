@@ -10,7 +10,7 @@ const groups = [
   ] },
   { title: 'Programmes and opportunities', links: [
     ['/assessment', 'Free discovery assessment'],
-    ['/for-young-people', 'For young people'], ['/programmes', 'All programmes'],
+    ['/for-young-people', 'Work experience'], ['/programmes', 'Work experience and youth leadership programmes'],
     ['/programmes/leadership-academy', 'Leadership Academy'],
     ['/programmes/pthfndr-accelerator', 'PthFndR Accelerator'],
     ['/programmes/discover-bootcamp', 'Discover Bootcamp'],

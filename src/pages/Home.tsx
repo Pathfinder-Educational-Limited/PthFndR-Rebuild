@@ -3,15 +3,12 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SEO from '../components/SEO';
 import { marketingPages } from '../content/seo/pages';
-import { COPY } from '../constants/copy';
 import { Eyebrow } from '../components/ui/Eyebrow';
 import { TriangleMotif } from '../components/ui/TriangleMotif';
 import { HomePageSchema, WebsiteSchema } from '../components/SEOSchemas';
 
 // Lazy load sections below the fold
 const ThreeStreamsSection = React.lazy(() => import('../components/ThreeStreamsSection'));
-const CoreOffersSection = React.lazy(() => import('../components/CoreOffersSection'));
-const WhosItForSection = React.lazy(() => import('../components/WhosItForSection'));
 const ImpactMetricsSection = React.lazy(() => import('../components/ImpactMetricsSection'));
 const FeaturedStoriesSection = React.lazy(() => import('../components/FeaturedStoriesSection'));
 
@@ -33,29 +30,29 @@ export default function Home() {
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             <div className="lg:col-span-7">
-              <Eyebrow tone="cyan" className="mb-6">Real projects · Practical skills · Evidence of capability</Eyebrow>
+              <Eyebrow tone="cyan" className="mb-6">For young people aged 16–24</Eyebrow>
               <h1
                 id="hero-heading"
                 className="font-heading font-extrabold tracking-tight text-pth-navy text-balance text-5xl sm:text-6xl lg:text-[5.5rem] leading-[0.95] mb-8"
               >
-                {COPY.HERO.HEADING_1}{' '}
-                <span className="text-pth-cyan">{COPY.HERO.HEADING_2}</span>
+                Build real experience.{' '}
+                <span className="text-pth-cyan">Learn to lead.</span>
               </h1>
               <p className="text-xl lg:text-2xl text-slate-600 font-medium max-w-xl mb-10">
-                {COPY.HERO.SUBHEADING}
+                Build your skills through work experience or take responsibility on a real project with the PthFndR Leadership Academy.
               </p>
               <div className="flex flex-wrap items-center gap-4">
                 <Link
-                  to="/assessment"
+                  to="/for-young-people"
                   className="inline-flex items-center gap-2 bg-pth-green text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#4ea858] transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5"
                 >
-                  Take the free assessment <ArrowRight size={20} aria-hidden="true" />
+                  Explore work experience <ArrowRight size={20} aria-hidden="true" />
                 </Link>
                 <Link
-                  to="/for-organisations/partnerships"
+                  to="/programmes/leadership-academy"
                   className="inline-flex items-center gap-2 border-2 border-pth-navy text-pth-navy px-8 py-4 rounded-xl font-bold text-lg hover:bg-pth-navy hover:text-white transition-all"
                 >
-                  Commission a programme
+                  Explore the Leadership Academy
                 </Link>
               </div>
             </div>
@@ -79,12 +76,16 @@ export default function Home() {
         </div>
       </section>
 
-      <section aria-label="Leadership Academy recruitment" className="bg-pth-navy-deep py-5 text-white">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 sm:px-6 lg:px-8">
-          <p><strong>PthFndR Leadership Academy</strong> · April 2027 to March 2028</p>
-          <Link to="/programmes/leadership-academy" className="inline-flex min-h-11 items-center gap-2 font-bold underline underline-offset-4">
-            Explore the Academy <ArrowRight size={18} aria-hidden="true" />
-          </Link>
+      <section aria-label="Work experience and youth leadership" className="mx-auto grid max-w-7xl gap-6 px-4 py-14 sm:px-6 md:grid-cols-2 lg:px-8">
+        <div className="rounded-2xl bg-slate-50 p-8">
+          <h2 className="font-heading text-2xl font-bold text-pth-navy">Work Experience</h2>
+          <p className="my-4 text-slate-700">Take on a short brief from an employer, get feedback and build examples you can use in applications and interviews.</p>
+          <Link to="/for-young-people" className="font-bold text-pth-navy underline underline-offset-4">See how employer projects work</Link>
+        </div>
+        <div className="rounded-2xl bg-slate-50 p-8">
+          <h2 className="font-heading text-2xl font-bold text-pth-navy">Youth Leadership</h2>
+          <p className="my-4 text-slate-700">Practise leading yourself and others, then take responsibility on a real project. Register interest for the planned April 2027 Academy intake.</p>
+          <a href="/programmes/leadership-academy#register" className="font-bold text-pth-navy underline underline-offset-4">Register interest in the Academy</a>
         </div>
       </section>
 
@@ -99,9 +100,7 @@ export default function Home() {
       </section>
 
       <Suspense fallback={<div className="h-40 flex items-center justify-center text-slate-400">Loading...</div>}>
-        <CoreOffersSection />
         <ThreeStreamsSection />
-        <WhosItForSection />
         <ImpactMetricsSection />
         <FeaturedStoriesSection />
       </Suspense>
