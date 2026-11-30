@@ -117,6 +117,7 @@ export default function Footer() {
         <div className="border-t border-white/10 py-6 text-sm text-slate-300 leading-relaxed">
           <p className="font-semibold text-white">PthFndR is the employability brand of Pathfinder Educational Limited.</p>
           <p>Registered in England and Wales. Company number 15659558.</p>
+          <p>UKPRN: 10099909 · ICO registration: ZC005028</p>
           <p>Registered office: 47 Lloyd Street, DiSH Floor 2, Manchester, England, M2 5LE.</p>
         </div>
 
